@@ -1,0 +1,27 @@
+section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+    color :#B22222;
+    background-color: black;
+}
+
+.title{
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.title {
+  /* The exact font name from the library */
+  font-family: 'Bebas Neue', sans-serif;
+  
+  /* To match your screenshot exactly: */
+  color: #B22222;       /* A deep red similar to your image */
+  font-size: 48px;      /* Adjust based on your needs */
+  letter-spacing: 1px;  /* Bebas Neue looks great with slight spacing */
+  text-transform: uppercase; /* Ensures it stays in all-caps */
+}
